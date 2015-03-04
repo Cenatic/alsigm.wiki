@@ -46,3 +46,13 @@ https://forja.cenatic.es/plugins/mediawiki/wiki/alsigm/index.php/P%C3%A1gina_pri
 
 #####[Presentaciones](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=576)
 
+###Foros de AL SIGM
+
+* [Soporte al-sigm 3.0](https://forja.cenatic.es/forum/forum.php?forum_id=742&group_id=223)
+* [Roadmap](https://forja.cenatic.es/forum/forum.php?forum_id=744&group_id=223)
+* [Forja](https://forja.cenatic.es/forum/forum.php?forum_id=786&group_id=223)
+* [Desarrollo AL SIGM 4.0](https://forja.cenatic.es/forum/forum.php?forum_id=797&group_id=223)
+* [Ranking empresas](https://forja.cenatic.es/forum/forum.php?forum_id=818&group_id=223)
+* [Negocio](https://forja.cenatic.es/forum/forum.php?forum_id=819&group_id=223)
+* [Premio micropymes](https://forja.cenatic.es/forum/forum.php?forum_id=882&group_id=223)
+* [Empleo](https://forja.cenatic.es/forum/forum.php?forum_id=998&group_id=223)
