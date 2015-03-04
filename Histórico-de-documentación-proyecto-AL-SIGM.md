@@ -15,3 +15,34 @@ https://forja.cenatic.es/plugins/mediawiki/wiki/alsigm/index.php/P%C3%A1gina_pri
 #####Diseño, análisis y pruebas
 
 * [Análisis de procedimientos SIGM](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=584)
+* [Diseño](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=585)
+* [Pruebas](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=586)
+
+#####Documentación de AL SIGM en desarrollo
+
+* [02_2014 Planificador para la conciliación de registros](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=839)
+* [05_2013 Portafirmas Minhap](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=722)
+* [11_2013 Cambios Registro presencial](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=730)
+* [Documentos para el desarrollo](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=842)
+
+#####Formación
+
+* [Cursos](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=680)
+* [Documentación para intercambio de procedimientos, trámites y reglas](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=615)
+* [Documentación técnica](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=613)
+* [Manuales](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=622)
+
+#####Gestión de la comunidad
+
+* [Actas](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=670)
+* [Acuerdos legales](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=671)
+* [Formularios de candidaturas](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=673)
+* [Modelo de soporte profesional](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=682)
+* [Obligaciones](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=674)
+* [Primer concurso Micropymes y emprendedores](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=727)
+* [Ranking de empresas](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=724)
+
+#####[Guías de referencia y buenas prácticas](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=577)
+
+#####[Presentaciones](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=576)
+
