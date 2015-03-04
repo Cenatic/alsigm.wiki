@@ -4,7 +4,6 @@ En este espacio podrás ver el histórico de información generada durante la an
 La nueva información, documentación generada en esta nueva etapa estará directamente disponible en las distintas secciones de Github del proyecto AL SIGM.
 
 ##Wiki
-
 En este enlace encontrarás el wiki con toda la información anterior disponible.
 
 https://forja.cenatic.es/plugins/mediawiki/wiki/alsigm/index.php/P%C3%A1gina_principal
