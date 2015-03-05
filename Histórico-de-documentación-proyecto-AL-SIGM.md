@@ -56,3 +56,15 @@ https://forja.cenatic.es/plugins/mediawiki/wiki/alsigm/index.php/P%C3%A1gina_pri
 * [Negocio](https://forja.cenatic.es/forum/forum.php?forum_id=819&group_id=223)
 * [Premio micropymes](https://forja.cenatic.es/forum/forum.php?forum_id=882&group_id=223)
 * [Empleo](https://forja.cenatic.es/forum/forum.php?forum_id=998&group_id=223)
+
+###Peticiones de AL SIGM
+
+[Incidencia Bugs AL SIGM 3.0](https://forja.cenatic.es/tracker/?atid=1006&group_id=223&func=browse)
+
+[Historial de soporte AL SIGM 3.0 (Sólo lectura, para nuevas peticiones diríjase a la sección foro soporte-alsigm3.0)](https://forja.cenatic.es/tracker/?atid=1007&group_id=223&func=browse)
+
+[Bugs](https://forja.cenatic.es/tracker/?atid=1057&group_id=223&func=browse)
+
+[Contribuciones](https://forja.cenatic.es/tracker/?atid=1059&group_id=223&func=browse)
+
+[Forja AL SIGM](https://forja.cenatic.es/tracker/?atid=1060&group_id=223&func=browse)
