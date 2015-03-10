@@ -47,6 +47,7 @@ Cualquier miembro de la comunidad que cumpla los requisitos mínimos para formar
 * el día de apertura para el envío de candidaturas,
 * el final del plazo para el envío de candidaturas y
 * el día en que se celebrará la votación.
+
 Los miembros que desean presentarse a la elección deberán enviar su candidatura al correo electrónico (pals@cenatic.es) a partir del día de apertura de envío de candidaturas y antes del final del plazo. El community manager hará pública la lista de candidaturas dos semanas antes de la elección en la sección de últimas noticias de la forja de AL SIGM y enviará dicha noticia al correo electrónico de los miembros de la comunidad.
 La votación se hará a través de la herramienta de votación de la forja de AL SIGM. El proceso de votación estará abierto durante 24 horas. Los 4 miembros más votados serán elegidos para formar parte del comité técnico y cualquier miembro de la comunidad podrá consultar el resultado de la elección en la forja de AL SIGM.
 Para formar parte del comité técnico, las personas elegidas deberán aceptar las funciones y las obligaciones del comité técnico mediante la firma de un documento de aceptación de dicha responsabilidad. Para la firma de dicho acuerdo, se utilizará la aplicación ecofirma que se puede descargar de la web del MINETUR y se enviará el xsig al buzón (pals@minetur.es).
@@ -75,6 +76,7 @@ Cualquier miembro de la comunidad que cumpla los requisitos mínimos para ser l�
 * el perfil adecuado para ser líder,
 * el día de apertura para el envío de candidaturas,
 * el final del plazo para el envío de candidaturas y el día en que se celebrará la votación.
+
 Los miembros que desean presentarse a la elección deberán enviar su candidatura al community manager de la comunidad al correo (pals@cenatic.es).
 La candidatura deberá ser enviada a partir del día de apertura de envío de candidaturas y antes del final del plazo. El community manager hará pública la lista de candidaturas dos semanas antes de la elección en la sección de últimas noticias de la forja de AL SIGM y enviará dicha noticia al correo electrónico de los miembros de la comunidad.
 La votación se hará a través de la herramienta de votación de la forja de AL SIGM. El proceso de votación estará abierto durante 24 horas. Cada miembro podrá votar a dos candidatos como máximo.
@@ -110,6 +112,7 @@ Cualquier miembro de la comunidad que cumpla los requisitos mínimos para ser co
 * el perfil adecuado para ser committer,
 * el día de apertura para el envío de candidaturas,
 * el final del plazo para el envío de candidaturas y el día en que se celebrará la votación.
+
 Los miembros que desean presentarse a la elección deberán enviar su candidatura al community manager de la comunidad al correo (pals@cenatic.es).
 La candidatura deberá ser enviada a partir del día de apertura de envío de candidaturas y antes del final del plazo. El community manager hará pública la lista de candidaturas dos semanas antes de la elección en la sección de últimas noticias de la forja de AL SIGM y enviará dicha noticia al correo electrónico de los miembros de la comunidad.
 La votación se hará a través de la herramienta de votación de la forja de AL SIGM. El proceso de votación estará abierto durante 24 horas. Cada miembro podrá votar a tres candidatos como máximo.
