@@ -91,17 +91,17 @@ Para actuar como líder, el elegido deberá aceptar las funciones y las obligaci
 El community manager de AL SIGM difundirá el nombre del líder de la comunidad en la sección última noticias de la forja y a través de la lista de correo (miembros@lists.forja.cenatic.es).
 
 #Requisitos mínimos de los candidatos para presentarse como líder de la comunidad
-Gran capacidad de liderazgo para asegurar la calidad del código, publicar la hoja de ruta y gestionar elementos fundamentales.
-Dedicación al trabajo en AL SIGM por encima de la media, invirtiendo su tiempo en la evolución tecnológica de AL SIGM y fortalecimiento de la comunidad.
-Habilidades comunicativas para motivar y atraer contribuidores potenciales a la comunidad AL SIGM.
-Gran experiencia profesional con el código fuente de AL SIGM para ayudar puntualmente a los committers y contribuidores de la comunidad.
-Actitud receptiva frente a los miembros de la comunidad y a nuevas ideas.
-Gran nivel de paciencia con los miembros la comunidad AL SIGM.
-Poseer carisma y ser una persona respetada frente a los miembros de la comunidad.
-Presencia constante en los canales de comunicación de la comunidad AL SIGM.
-Gran capacidad de análisis y síntesis de AL SIGM.
-Asumir la responsabilidad total del desarrollo de AL SIGM en la comunidad.
-Capacidad de visión del proyecto, fijando su dirección y crecimiento.
+* Gran capacidad de liderazgo para asegurar la calidad del código, publicar la hoja de ruta y gestionar elementos fundamentales.
+* Dedicación al trabajo en AL SIGM por encima de la media, invirtiendo su tiempo en la evolución tecnológica de AL SIGM y fortalecimiento de la comunidad.
+* Habilidades comunicativas para motivar y atraer contribuidores potenciales a la comunidad AL SIGM.
+* Gran experiencia profesional con el código fuente de AL SIGM para ayudar puntualmente a los committers y contribuidores de la comunidad.
+* Actitud receptiva frente a los miembros de la comunidad y a nuevas ideas.
+* Gran nivel de paciencia con los miembros la comunidad AL SIGM.
+* Poseer carisma y ser una persona respetada frente a los miembros de la comunidad.
+* Presencia constante en los canales de comunicación de la comunidad AL SIGM.
+* Gran capacidad de análisis y síntesis de AL SIGM.
+* Asumir la responsabilidad total del desarrollo de AL SIGM en la comunidad.
+* Capacidad de visión del proyecto, fijando su dirección y crecimiento.
 
 #Elección de un committer
 El comité de dirección designará directamente a 2 ó 3 committers para el primer año de funcionamiento de la comunidad. Después de 6 meses se procederá de la forma que se detalla a continuación.
@@ -126,11 +126,11 @@ Para actuar como committer, el elegido deberá aceptar las funciones y las oblig
 El community manager de AL SIGM difundirá el nombre del committer de la comunidad en la sección última noticias de la forja y a través de la lista de correo (alsigm-miembros@lists.forja.cenatic.es).
 
 #Requisitos mínimos de los candidatos para presentarse como committer de la comunidad
-Habilidad y gran experiencia en la resolución de bugs vía parches o contribuciones en general de código, así como la sugerencia de nuevas funcionalidades.
-Experiencia en foros de discusiones técnicas y resolución de problemas en la Comunidad de AL SIGM.
-Experiencia demostrada en listas de desarrolladores de AL SIGM.
-Gran experiencia profesional con el código fuente de AL SIGM.
-Experiencia profesional contrastada con Git.
-Alto nivel de programación en Java.
-Contribución contrastada en comunidad de software libre
-Habilidades compartir conocimiento y apoyar a los demás miembros de la comunidad de AL SIGM
+* Habilidad y gran experiencia en la resolución de bugs vía parches o contribuciones en general de código, así como la sugerencia de nuevas funcionalidades.
+* Experiencia en foros de discusiones técnicas y resolución de problemas en la Comunidad de AL SIGM.
+* Experiencia demostrada en listas de desarrolladores de AL SIGM.
+* Gran experiencia profesional con el código fuente de AL SIGM.
+* Experiencia profesional contrastada con Git.
+* Alto nivel de programación en Java.
+* Contribución contrastada en comunidad de software libre
+* Habilidades compartir conocimiento y apoyar a los demás miembros de la comunidad de AL SIGM.
