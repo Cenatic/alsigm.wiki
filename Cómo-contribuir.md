@@ -1,77 +1,27 @@
+#Cómo contribuir a AL SIGM en @github
+
+Git, como herramienta de versionado, ha ganado mucha popularidad, pero además, la llegada de github como repositorio de código ofrecido como servicio a modo de SaaS, hay dudas sobre qué ha provocado más popularidad a qué, si git a github, o github a git, dejemos la discusión para otro momento :-). Por lo tanto no es raro que la mayoría de herramientas y librearías que usas en el día a día estén alojadas en github, lo que hace realmente valioso que se tengan al menos conocimientos rudimentarios de git, y más aún saber cómo poder contribuir con parches o cambios a tus proyectos preferidos.
+
+Imagina que estás trabajando y encuentras un bug en una biblioteca, esta biblioteca está escrita en un lenguaje que conoces y decides dar un paso al frente y resolver el problema. Daremos por supuesto que conoces los comandos básicos de git y que ya tienes una cuenta creada y configurada en github para poder trabajar, si no es así, puedes consultar el libro [Pro git](http://git-scm.com/book/es/v1) para resolver cualquier tipo de duda al respecto.
+
+##Creando un fork
+
+El primer paso es crear un fork del repositorio sobre el quieres colaborar, los manteiners del proyecto a priori no confían en cualquier persona para aceptar sus contribuciones de código, por lo que si quieres hacer tus cambios necesitas primero crear un fork, que no es mas que crear una copia del repositorio en tu cuenta de github local en la cual tú tengas control total.
+
+##Crea el fork en local
+
+Supongamos que creaste un fork del repositorio de AL SIGM:https://github.com/Cenatic/alsigm, ahora deberás hacer un clone. ej:**git clone git@github.com:tuusuario/hardcodersmx.github.com**
+
+<figure class='code'><figcaption><span>Clona tu repositorio</span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
+</pre></td><td class='code'><pre><code class='bash'><span class='line'>git clone git@github.com:tuusuario/cenatic/alsigm.github.com</span></code></pre></td></tr></table></div></figure>
+
+Con esto tendrás una copia local (clone) de tu fork en github, ya estamos casi listos para empezar a trabajar.
+
+##Crea tu 'feature branch'
+
+En este momento estás listo para corregir el bug, pero antes de ponerte a desarrollar hay algo más que deberías hacer. La mayoría de los proyectos, casi todos, prefieren que todos tus cambios los hagas en un 'feature branch', esto es, que crees una nueva rama de desarrollo para añadir tus cambios, esto es útil para aislar tus cambios de todo lo demás, y te puede ser útil si en medio del desarrollo encuentras algún otro bug. En lugar de dejar todo embarrado en la misma rama deberás crear una nueva rama para ese otro 'feature', así el mantainer del proyecto podrá aplicar los cambios individualmente.
+
+_Recuerda siempre usar un nombre descriptivo para la rama que vas a crear._
 
 
 
-Say you want to contribute changes to someone else’s repository (eg, this one).
-Go to the repository on github. (Say it’s by myfriend, and is called the_repo, then you’ll find it athttp://github.com/myfriend/the_repo.)
-Click the “Fork” button at the top right.
-You’ll now have your own copy of that repository in your github account.
-Open a terminal/shell.
-Type
-$ git clone git@github.com:username/the_repo
-
-where username is your username.
-You’ll now have a local copy of your version of that repository.
-Change into that project directory (the_repo):
-$ cd the_repo
-
-Add a connection to the original owner’s repository.
-$ git remote add myfriend git://github.com/myfriend/the_repo
-
-Note the distinction between git@github.com: in the first case and git://github.com/ in the second case. I’m not sure why these need to be the way they are, but that’s what works for me.
-Also note the first myfriend does not need to be the same as the username of myfriend. You could very well choose:
-$ git remote add repo_nickname git://github.com/myfriend/the_repo
-
-To check this remote add set up:
-$ git remote -v
-
-Make changes to files.
-git add and git commit those changes
-git push them back to github. These will go to your version of the repository.
-Note: if you get an error like:
-error: src refspec master does not match any.
-error: failed to push some refs to 'git@github.com:username/the_repo'
-
-Then try git push origin HEAD:gh-pages (see stackoverflow.). Typing git show-ref can show what reference to put after HEAD.
-Go to your version of the repository on github.
-Click the “Pull Request” button at the top.
-Note that your friend’s repository will be on the left and your repository will be on the right.
-Click the green button “Create pull request”. Give a succinct and informative title, in the comment field give a short explanation of the changes and click the green button “Create pull request” again.
-Pulling others’ changes
-Before you make further changes to the repository, you should check that your version is up to date relative to your friend’s version.
-Go into the directory for the project and type:
-$ git pull myfriend master
-
-This will pull down and merge all of the changes that your friend has made.
-Now push them back to your github repository.
-$ git push
-
-Handling pull requests
-Say your friend has suggested some changes to your code.
-Ask them to get a github account and follow the instructions above: fork your repository, make the changes, and submit a pull request.
-Once they do that, you’ll get an email about it. How to handle it?
-Using the github website:
-Go to your version of the repository.
-Click on “Pull Requests” at the top.
-Click on the particular request.
-You’ll see their comments on the pull request, and can click to see the exact changes.
-If you want them to make further changes before you merge the changes into your repository, add a comment.
-If you hate the whole idea, just click the “Close” button.
-If you want to merge the changes into your repository, click the “Merge pull request” button.
-Your github repository will now be fixed, but you’ll want to get them into your local repository, too.
-Open a terminal/shell, and type
-$ git pull
-
-Using the command line
-You don’t have to use the github website for this.
-Open a terminal/shell.
-Go into the directory for your project.
-Add a connection to your friend’s version of the github repository, if you haven’t already.
-$ git remote add myfriend git://github.com/myfriend/the_repo
-
-Pull his/her changes.
-$ git pull myfriend master
-
-Push them back to your github repository.
-$ git push
-
-The pull request on github will be automatically closed.
