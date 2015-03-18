@@ -12,7 +12,7 @@
 
 [Código de conducta](https://github.com/Cenatic/alsigm/wiki/C%C3%B3digo-conducta)
 
-[Cómo contribuir](https://github.com/Cenatic/alsigm/wiki/C%C3%B3mo-contribuir)
+[Contribuye](https://github.com/Cenatic/alsigm/wiki/Contribuye)
 
 [Formación](https://github.com/Cenatic/alsigm/wiki/Formaci%C3%B3n)
 
