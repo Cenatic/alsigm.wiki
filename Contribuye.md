@@ -12,8 +12,9 @@ El primer paso es crear un fork del repositorio sobre el quieres colaborar, los 
 
 Supongamos que creaste un fork del repositorio de AL SIGM:https://github.com/Cenatic/alsigm, ahora deberás hacer un clone. ej:**git clone git@github.com:tuusuario/hardcodersmx.github.com**
 
-<figure class='code'><figcaption><span>Clona tu repositorio</span></figcaption><div class="highlight"><table><tr><td class="gutter"><pre class="line-numbers"><span class='line-number'>1</span>
-</pre></td><td class='code'><pre><code class='bash'><span class='line'>git clone git@github.com:tuusuario/cenatic/alsigm.github.com</span></code></pre></td></tr></table></div></figure>
+| |Clona tu repositorio |
+| ------------- |:-------------:|
+| 1 | git clone git@github.com:tuusuario/cenatic/alsigm.github.com|
 
 Con esto tendrás una copia local (clone) de tu fork en github, ya estamos casi listos para empezar a trabajar.
 
@@ -22,6 +23,7 @@ Con esto tendrás una copia local (clone) de tu fork en github, ya estamos casi 
 En este momento estás listo para corregir el bug, pero antes de ponerte a desarrollar hay algo más que deberías hacer. La mayoría de los proyectos, casi todos, prefieren que todos tus cambios los hagas en un 'feature branch', esto es, que crees una nueva rama de desarrollo para añadir tus cambios, esto es útil para aislar tus cambios de todo lo demás, y te puede ser útil si en medio del desarrollo encuentras algún otro bug. En lugar de dejar todo embarrado en la misma rama deberás crear una nueva rama para ese otro 'feature', así el mantainer del proyecto podrá aplicar los cambios individualmente.
 
 _Recuerda siempre usar un nombre descriptivo para la rama que vas a crear._
+
 
 
 
