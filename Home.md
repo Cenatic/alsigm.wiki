@@ -4,17 +4,17 @@
 
 ####Comunidad
 
-Composición
+[Composición](https://github.com/Cenatic/alsigm/wiki/Composici%C3%B3n)
 
-Modelo de gobierno
+[Modelo de gobierno](https://github.com/Cenatic/alsigm/wiki/Modelo-de-gobierno)
 
-Acuerdos legales
+[Acuerdos legales](https://github.com/Cenatic/alsigm/wiki/Acuerdos-legales)
 
-Código de conducta
+[Código de conducta](https://github.com/Cenatic/alsigm/wiki/C%C3%B3digo-conducta)
 
-Cómo contribuir
+[Cómo contribuir](https://github.com/Cenatic/alsigm/wiki/C%C3%B3mo-contribuir)
 
-Formación
+[Formación](https://github.com/Cenatic/alsigm/wiki/Formaci%C3%B3n)
 
 ####Histórico de documentación
 
