@@ -8,6 +8,8 @@
 
 [Modelo de gobierno](https://github.com/Cenatic/alsigm/wiki/Modelo-de-gobierno)
 
+[Hoja de ruta](https://github.com/Cenatic/alsigm/wiki/Hoja-de-ruta)
+
 [Acuerdos legales](https://github.com/Cenatic/alsigm/wiki/Acuerdos-legales)
 
 [Código de conducta](https://github.com/Cenatic/alsigm/wiki/C%C3%B3digo-conducta)
