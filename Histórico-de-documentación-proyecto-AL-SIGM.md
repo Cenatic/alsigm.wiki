@@ -68,3 +68,17 @@ https://forja.cenatic.es/plugins/mediawiki/wiki/alsigm/index.php/P%C3%A1gina_pri
 [Contribuciones](https://forja.cenatic.es/tracker/?atid=1059&group_id=223&func=browse)
 
 [Forja AL SIGM](https://forja.cenatic.es/tracker/?atid=1060&group_id=223&func=browse)
+
+###Listas de correo
+
+Aquí se pueden encontrar los enlaces a los archivos del histórico de las listas de correo de AL SIGM
+
+[Lista comité de dirección](https://lists.forja.cenatic.es/pipermail/alsigm-comdireccion/)
+
+[Lista comité técnico](https://lists.forja.cenatic.es/pipermail/alsigm-comtecnico/)
+
+[Lista empresas](https://lists.forja.cenatic.es/pipermail/alsigm-empresas/)
+
+[Lista miembros](https://lists.forja.cenatic.es/pipermail/alsigm-miembros/)
+
+[Lista novedades](https://lists.forja.cenatic.es/pipermail/alsigm-novedades/)
