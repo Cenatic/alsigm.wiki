@@ -63,7 +63,7 @@ git pull mainstream master
 
 Ya que contamos con todos los nuevos cambios en el repositorio es hora de hacer un rebase, al hacer un rebase aplicamos todos los commits que se encuentren en mainstream (master) y no en nuestra feature branch, para posteriormente aplicar el commit de nuestra rama al último, como si fuera el último cambio que se hubiera realizado. Recomendamos leer 3.6 Git Branching - Rebasing para comprender completamente este paso.
 
-| |Ejemplo|
+| |Hacer el rebase|
 | ------------- |:-------------:|
 | 1 |_Primero nos regresamos a nuestro feature branch_|
     |git checkout fix_issue_123
@@ -71,3 +71,27 @@ Ya que contamos con todos los nuevos cambios en el repositorio es hora de hacer 
     |_Para hacer el rebase desde master a nuestra rama actual_
     |git rebase master
     
+Si llega a ocurrir cualquier conflicto en este punto tenemos que corregirlo y continuar con el proceso.
+
+##Subir cambios
+
+Todo esta listo, el problema es que nadie mas que tu puede ver tus cambios, es hora de subir tus cambios a github.
+
+| |push a origin|
+| ------------- |:-------------:|
+| 1 |_Necesitamos subir nuestro feature branch a github para que el mundo lo vea_|
+    |git push origin fix_issue_123|
+
+##Pull request
+
+Ahora tan solo tienes que ir a github, cambiar a tu feature branch y hacer el pull request. Recuerda poner un mensaje entendible y conciso sobre qué se trata. Después de eso tan solo falta darle seguimiento y esperar a que se apruebe.
+
+##Aclaración
+
+No todos los proyectos de software se manejan de la misma manera, algunos pueden requerir un rebase mientras otros no, e incluso algunos pueden tener otro mecanismo distinto al pull request, recuerda siempre buscar si el proyecto tiene algún lineamiento para el contribuidor.
+
+Para una lectura mucho más profunda y detallada sobre git y github recomendamos las lecturas de los siguientes textos:
+
+1.- [Aprende Git...y de paso github](http://www.amazon.es/Aprende-Git-y-camino-GitHub-ebook/dp/B00K515GL2/ref=sr_1_2?s=digital-text&ie=UTF8&qid=1427101527&sr=1-2)
+
+2.- [Git](http://git-scm.com/book/es/v1)
