@@ -24,6 +24,14 @@ En este momento estás listo para corregir el bug, pero antes de ponerte a desar
 
 _Recuerda siempre usar un nombre descriptivo para la rama que vas a crear._
 
+| |Crea tu feature branch (Dentro de tu proyecto, ¡claro!) |
+| ------------- |:-------------:|
+| 1 | git checkout -b fix_issue_123|
 
+El comando anterior crea la nueva rama y te cambiá a ella para que puedas trabajar.
+
+##¡Realiza tus cambios!
+
+Ahora sí, realiza todos los cambios que quieras, agrega al stage tus archivos y haz un commit con un mensaje descriptivo.
 
 
