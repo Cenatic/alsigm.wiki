@@ -62,3 +62,12 @@ sobre master no deberías de tener ningún problema ni conflicto.
 git pull mainstream master
 
 Ya que contamos con todos los nuevos cambios en el repositorio es hora de hacer un rebase, al hacer un rebase aplicamos todos los commits que se encuentren en mainstream (master) y no en nuestra feature branch, para posteriormente aplicar el commit de nuestra rama al último, como si fuera el último cambio que se hubiera realizado. Recomendamos leer 3.6 Git Branching - Rebasing para comprender completamente este paso.
+
+| |Ejemplo|
+| ------------- |:-------------:|
+| 1 |_Primero nos regresamos a nuestro feature branch_|
+    |git checkout fix_issue_123
+    |
+    |_Para hacer el rebase desde master a nuestra rama actual_
+    |git rebase master
+    
