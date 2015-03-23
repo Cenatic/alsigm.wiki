@@ -10,11 +10,11 @@ El primer paso es crear un fork del repositorio sobre el quieres colaborar, los 
 
 ##Crea el fork en local
 
-Supongamos que creaste un fork del repositorio de AL SIGM:https://github.com/Cenatic/alsigm, ahora deberás hacer un clone. ej:**git clone git@github.com:tuusuario/hardcodersmx.github.com**
+Supongamos que creaste un fork del repositorio de AL SIGM:https://github.com/Cenatic/alsigm, ahora deberás hacer un clone. ej:**git clone git@github.com:tuusuario/hard.github.com**
 
 | |Clona tu repositorio |
 | ------------- |:-------------:|
-| 1 | git clone git@github.com:tuusuario/cenatic/alsigm.github.com|
+| 1 | git clone git://github.com/Cenatic/alsigm.git|
 
 Con esto tendrás una copia local (clone) de tu fork en github, ya estamos casi listos para empezar a trabajar.
 
