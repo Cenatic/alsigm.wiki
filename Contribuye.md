@@ -43,8 +43,20 @@ Ahora sí, realiza todos los cambios que quieras, agrega al stage tus archivos y
 
 ##Rebase
 
-Este paso puede ser opcional dependiendo del tiempo que te haya tomado realizar tus cambios y del proyecto al que quieras contribuir.
+Este paso puede ser opcional dependiendo del tiempo que te haya llevado realizar tus cambios y del proyecto al que quieras contribuir.
+Durante el tiempo que empleaste en crear tus cambios el desarrollo del proyecto original continuó, por lo que es muy probable que tengas que realizar un rebase, o mínimo un merge convencional, para que se puedan integrar tus cambios.
+Para eso primero nos ocupamos de obtener todos los cambios que hayan ocurrido en el repositorio original.
 
-Durante el tiempo que tomaste en crear tus cambios el desarrollo del proyecto original continuo, por lo que es muy probable que tengas que realizar un rebase o mínimo un merge convencional para que puedan integrar tus cambios.
+| |Ejemplo|
+| ------------- |:-------------:|
+| 1 |Los nuevos cambios los integraremos sobre master |
+    |y no sobre nuestro feature branch
+    |git checkout master
+    |Para obtener los nuevos cambios ocupamos agregar un "remote" para que git
+    |pueda localizar el repositorio convencional, usualmente al remote que apunta al
+# repositorio tradicional se le llama mainstream
+git remote add mainstream git@github.com:hardcodersmx/hardodersmx.github.com
 
-Para eso primero ocupamos obtener todos los cambios que hayan ocurrido en el repositorio original
+# Posteriormente bajamos todos los cambios, si hiciste caso y no desarrollaste nada 
+# sobre master no deberías de tener ningún problema ni conflicto.
+git pull mainstream master
