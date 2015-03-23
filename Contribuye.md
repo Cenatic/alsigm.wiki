@@ -34,4 +34,17 @@ El comando anterior crea la nueva rama y te cambiá a ella para que puedas traba
 
 Ahora sí, realiza todos los cambios que quieras, agrega al stage tus archivos y haz un commit con un mensaje descriptivo.
 
+| |Ejemplo|
+| ------------- |:-------------:|
+| 1 | #Edita test1.foo|
+| 2 | #Edita test2.foo|
+| 3 | git add test1.foo test2.foo|
+| 4 | git commit -m 'Added two test cases for feature 123'|
 
+##Rebase
+
+Este paso puede ser opcional dependiendo del tiempo que te haya tomado realizar tus cambios y del proyecto al que quieras contribuir.
+
+Durante el tiempo que tomaste en crear tus cambios el desarrollo del proyecto original continuo, por lo que es muy probable que tengas que realizar un rebase o mínimo un merge convencional para que puedan integrar tus cambios.
+
+Para eso primero ocupamos obtener todos los cambios que hayan ocurrido en el repositorio original
