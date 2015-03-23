@@ -90,7 +90,7 @@ Ahora tan solo tienes que ir a github, cambiar a tu feature branch y hacer el pu
 
 No todos los proyectos de software se manejan de la misma manera, algunos pueden requerir un rebase mientras otros no, e incluso algunos pueden tener otro mecanismo distinto al pull request, recuerda siempre buscar si el proyecto tiene algún lineamiento para el contribuidor.
 
-Para una lectura mucho más profunda y detallada sobre git y github recomendamos las lecturas de los siguientes textos:
+_Para una lectura mucho más profunda y detallada sobre git y github recomendamos las lecturas de los siguientes textos:_
 
 1.- [Aprende Git...y de paso github](http://www.amazon.es/Aprende-Git-y-camino-GitHub-ebook/dp/B00K515GL2/ref=sr_1_2?s=digital-text&ie=UTF8&qid=1427101527&sr=1-2)
 
