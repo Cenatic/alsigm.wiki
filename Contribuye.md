@@ -54,9 +54,11 @@ Para eso primero nos ocupamos de obtener todos los cambios que hayan ocurrido en
     |git checkout master
     |Para obtener los nuevos cambios ocupamos agregar un "remote" para que git
     |pueda localizar el repositorio convencional, usualmente al remote que apunta al
-# repositorio tradicional se le llama mainstream
-git remote add mainstream git@github.com:hardcodersmx/hardodersmx.github.com
+    |repositorio tradicional se le llama mainstream
+    |git remote add mainstream git@github.com:hardcodersmx/hardodersmx.github.com
 
-# Posteriormente bajamos todos los cambios, si hiciste caso y no desarrollaste nada 
-# sobre master no deberías de tener ningún problema ni conflicto.
+Posteriormente bajamos todos los cambios, si hiciste caso y no desarrollaste nada 
+sobre master no deberías de tener ningún problema ni conflicto.
 git pull mainstream master
+
+Ya que contamos con todos los nuevos cambios en el repositorio es hora de hacer un rebase, al hacer un rebase aplicamos todos los commits que se encuentren en mainstream (master) y no en nuestra feature branch, para posteriormente aplicar el commit de nuestra rama al último, como si fuera el último cambio que se hubiera realizado. Recomendamos leer 3.6 Git Branching - Rebasing para comprender completamente este paso.
