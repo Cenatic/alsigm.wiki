@@ -56,10 +56,49 @@ Cambiate dentro de la carpeta del repositorio clonado y después en este punto, 
 | ------------- |:-------------:| -----:|
 | git remote add upstream git@github.com:twbs/bootstrap.git      |
 
+Esto ahora te permitirá que hacer un pull de cambios del origen localmente y combinarlos, así:
 
+| git fetch upstream         |
+| ------------- |:-------------:| -----:|
+| git merge upstream/master      |
 
-| cd bootstrap 
-| git remote add upstream git@github.com:twbs/bootstrap.git 
+###Paso 4: Crea una nueva rama y cámbiate a ella con checkout
+
+Sin embargo, antes de hacer tus propios cambios, crea una rama para el tema:
+
+| git checkout -b mejora_345        |
 | ------------- |:-------------:| -----:|
 
+###Paso 5: Haz un commit
 
+Ahora puedes hacer tus cambios y crear un commit que registre solamente esos cambios
+
+| git commit -am "Se ha agregado una carita feliz a la documentación."        |
+| ------------- |:-------------:| -----:|
+
+###Paso 6: Haz un push
+
+Enseguida, haz un push de la rama tema hacia tu propio fork del proyecto.
+
+| git push origin mejora_345        |
+| ------------- |:-------------:| -----:|
+
+###Paso 7: Crea un Pull Request
+
+Por último se creará un pull request, en primer lugar, ve a tu fork del repositorio. Es posible que veas un mensaje que dice “your recently pushed branches“, y si es así, puedes elegir “Compare and Pull Request“. De lo contrario, puedes seleccionar tu rama en el menú desplegable, y luego hacer clic en “Pull Request” o “Compare” en la parte superior derecha del repositorio.
+
+![](http://techtastico.com/files/2013/08/4-Comparar-y-hacer-un-Pull-Request.jpg)
+![](http://techtastico.com/files/2013/08/5-Menu-de-las-ramas-en-GitHub.jpg)
+
+Cualquiera de ellos te llevará a una página donde puede crear un pull request y hacer comentarios sobre la solicitud. Esta página también incluye una visualización de los cambios realizados. Esto hace que sea fácil para el administrador del proyecto ver lo que has hecho y tomar decisiones fáciles sobre si es apropiado combinar tu commit. Si tienes alguna duda, puedes pedir ayuda en los comentarios, sino quedaste conforme también puedes pedir que se limpe tu solicitud de extracción y vuelvas a enviar, y posteriormente cerrar la solicitud de extracción.
+
+Debes tener en cuenta que es muy importante que muestres a los administradores de un proyecto pleno respeto, después de todo, siempre se puede utilizar la versión bifurcada del código, y si deciden no aceptar tu pull request, es porque tienen la posición de hacerlo. Recuerda que, de acuerdo con Zach Holman, un empleado de Github, en su artículo “Cómo GitHub usa GitHub para contruir GitHub“, los pull requests son conversaciones. Esta es la forma en que deben ser tratadas, en vez de esperar que tu commit sea aceptado, así que solamente debes esperar que se abra una la conversación sobre el código que escribiste.
+
+##Los Issues de Github + Pull Request = el Zen de la administración de proyectos
+
+GitHub ofrece en cada repositorio una sección llamada Issues, que es una manera robusta de crear conversaciones documentados, interactivas, y automatizadas acerca de los errores o las características de un determinado proyecto. Mientras que los issues se pueden desactivar, están habilitados de forma predeterminada. Hay un montón de características impresionantes que issues ha incorporado, pero una de las características más importantes es su integración con los pull request. Un usuario puede hacer referencia a un tema en los issues en su mensaje de commit con sólo incluir la identificación numérica del issue en el mensaje de confirmación. Por ejemplo:
+
+| git commit -am "Agregando un encabezado; repara el problema #3"       |
+| ------------- |:-------------:| -----:|
+
+Este mensaje de confirmación marcará automáticamente el issue número 3 como cerrado en que se acepta el pull request asociado. Este tipo de automatización hace de GitHub una maravillosa herramienta para la gestión de proyectos de programación.
