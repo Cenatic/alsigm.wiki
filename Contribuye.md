@@ -46,4 +46,20 @@ Clona el repositorio usando la URL que está en el sidebar:
 | git@github.com:carlosleopoldo/bootstrap.git        |
 | ------------- |:-------------:| -----:|
 
+![](http://techtastico.com/files/2013/08/3-Clonando-en-GitHub.jpg)
+
+###Paso 3: Añade el upstream remoto
+
+Cambiate dentro de la carpeta del repositorio clonado y después en este punto, puedes añadir el upstream remoto:
+
+| cd bootstrap         |
+| ------------- |:-------------:| -----:|
+| git remote add upstream git@github.com:twbs/bootstrap.git      |
+
+
+
+| cd bootstrap 
+| git remote add upstream git@github.com:twbs/bootstrap.git 
+| ------------- |:-------------:| -----:|
+
 
