@@ -102,3 +102,11 @@ GitHub ofrece en cada repositorio una sección llamada Issues, que es una manera
 | ------------- |:-------------:| -----:|
 
 Este mensaje de confirmación marcará automáticamente el issue número 3 como cerrado en que se acepta el pull request asociado. Este tipo de automatización hace de GitHub una maravillosa herramienta para la gestión de proyectos de programación.
+
+##Tu actitud es muy importante
+
+Recuerda, el código abierto es impulsado por personas que tienen la actitud de intercambiar conocimientos y crear inteligencia colaborativa es un esfuerzo que vale la pena. Tu participación en estos proyectos será más eficaz si te acercas a un proyecto determinado con una actitud inquisitiva que pregunta “¿cómo puedo ayudar?” En lugar de una actitud cerrada, que dice: “Yo voy a ayudar en lo que quiero.” Las personas en el mundo del código abierto quieren trabajar con personas que realmente están impulsadas para ayudar a otras.
+
+##Conclusión
+
+Si estás interesado en participar en un proyecto de código abierto, ¡excelente! Recuerda, si te acercas al proyecto con la actitud correcta y empiezas poco a poco, podrás ver tu nombre en un la lista de los Pull Requests fusionados con el proyecto, y lo podrán ver personas de todo el mundo que lo utilizan todos los días, esto es bueno para mejorar tu reputación cómo desarrollador. Tómate el tiempo para aprender sobre el proyecto y las personas que están involucradas con el proyecto. Desarrolla un interés genuino en ayudar al mejorar el proyecto. El poder de GitHub y el mundo de código abierto sigue creciendo todos los días, así que comienzan a colaborar con otros desarrolladores, para que puedas ser parte de ese mundo.
