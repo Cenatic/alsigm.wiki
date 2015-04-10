@@ -9,7 +9,6 @@ Para la elaboración del primer Roadmap se tendrán en cuenta las necesidades y 
 
 En el curso de desarrolladores llevado a cabo en la herramienta colaborativa en linea basada en Moodle del campus de CENATIC, se habilitará un foro específico para el Roadmap, donde los usuarios puedan detallar sus peticiones, y comentar con el resto de alumnos la necesidad de cada desarrollo, así como la manera de afrontar su implementación.
 
-Además, se estudiarán para su posible inclusión en el Roadmap las solicitudes planteadas en la Forja de AL SIGM por los usuarios de la comunidad (a través del Foro o listas de correo, etc), así como las necesidades detectadas en la herramienta de Gestión de Incidencias (“Peticiones”) de la plataforma. El primer Roadmap estará disponible a finales de junio de 2013.
 
 Así mismo se recogerán como posibles desarrollos del Roadmap de AL SIGM 4.0, aquellas peticiones de los grupos de usuarios piloto del proyecto de desarrollo AL SIGM 3.0, planteadas durante la ejecución del mismo, pero no afrontadas como parte de su alcance.
 
@@ -22,7 +21,7 @@ El community manager dará publicidad de la apertura de un periodo de discusión
 * el día de apertura de discusión sobre el Roadmap
 * el final del plazo de discusión
 
-La duración de este periodo será de 30 días como máximo y se usará el foro del Roadmap como medio de discusión. Después de este período el comité técnico y el líder de la comunidad tendrán 15 días para redactar una propuesta de roadmap, teniendo en cuenta las aportaciones y discusiones realizadas en el foro, que será la que se someta a votación.
+La duración de este periodo será de 30 días como máximo y se usará el foro del Roadmap como medio de discusión. Después de este período el comité técnico y el líder de la comunidad tendrán 15 días para redactar una propuesta de roadmap, teniendo en cuenta las aportaciones y discusiones realizadas en issues, que será la que se someta a votación.
 
 Una vez que el comité técnico fije la fecha de votación para la aprobación o rechazo de la propuesta del Roadmap, el community manager dará publicidad de la convocatoria para la votación del Roadmap a través de la lista (alsigm-miembros@lists.forja.cenatic.es) informando a los miembros de la comunidad de:
 * el día de apertura de la votación del Roadmap
