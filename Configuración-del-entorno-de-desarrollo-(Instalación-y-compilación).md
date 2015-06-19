@@ -37,13 +37,13 @@ El objeto del presente documento es el de detallar los requisitos de configuraci
 
 #### Requisitos Software
 
-Sistema operativo Windows XP, OpenSUSE 11, Windows 7
-Servidor de aplicaciones Apache Tomcat 7.0.16
-Servidor de base de datos PostgreSQL 9.0.3
-Cliente de base de datos pgAdmin III 1.12
-Gestor de documentos LibreOffice 3.3 o superior, escuchando en el puerto 8100
-IDE Eclipse 3.6 Helios o superior
-Máquina virtual Java JDK 1.5 para compilar, 1.6 para Apache Tomcat
+* Sistema operativo Windows XP, OpenSUSE 11, Windows 7
+* Servidor de aplicaciones Apache Tomcat 7.0.16
+* Servidor de base de datos PostgreSQL 9.0.3
+* Cliente de base de datos pgAdmin III 1.12
+* Gestor de documentos LibreOffice 3.3 o superior, escuchando en el puerto 8100
+* IDE Eclipse 3.6 Helios o superior
+* Máquina virtual Java JDK 1.5 para compilar, 1.6 para Apache Tomcat
 
 #### Requisitos de instalación
 
@@ -131,26 +131,33 @@ En caso de que se quiera generar, regenerar los proyectos proporcionados con los
 
 `<settings>`
 
-`<profiles>`
-`<profile>`
-`<id>development</id>`
+```
+<profiles>
+<profile>
+<id>development</id>
+```
+```
+<properties>
+<JAVA_1_5_HOME>c:/desarrollo/java/jdk1.5/</JAVA_1_5_HOME>
+</properties>
+```
 
-`<properties>`
-`<JAVA_1_5_HOME>c:/desarrollo/java/jdk1.5/</JAVA_1_5_HOME>`
-`</properties>`
+```
+</profile>
+</profiles>
+```
 
-`</profile>`
-`</profiles>`
-
-`<activeProfiles>`
-`<activeProfile>development</activeProfile>`
-`</activeProfiles>`
+```
+<activeProfiles>
+<activeProfile>development</activeProfile>
+</activeProfiles>
+```
 
 `</settings>`
 
 **Nota:** esto solo es necesario si se quiere regenerar con maven, en caso de quererlo hacer con otro Ide no será necesario.
 
-#### Importación para eclipse
+####Importación para eclipse
 
 Mediante la ejecución de mvn eclipse:clean eclipse:eclipse en el proyecto deseado se podrá generar automáticamente el archivo .project y .classpath necesario para la importación del proyecto en eclipse. En eclipse adicionalmente se deberá definir la variable de classpath M2_REPO que deberá apuntar al repositorio local. En maven el repositorio local por defecto se encuentra bajo la ruta “home del usuario actual”/.m2/repository.
 
