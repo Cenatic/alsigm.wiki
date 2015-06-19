@@ -182,7 +182,7 @@ Manual de Uso Herramienta Configuraciones Básicas
 
 **mvn clean package -Dmaven.test.skip=true** : genera artefacto pero no lo copia al repositorio local)
 
-**mvn clean install -Dmaven.test.skip=true ** : además de generar el artefacto lo copia en el repositorio local para que se use por el resto de proyectos, en caso de no estar en el repositorio local el resto de proyectos que lo usen no se actualizarán a este nuevo artefacto generado.
+**mvn clean install -Dmaven.test.skip=true** : además de generar el artefacto lo copia en el repositorio local para que se use por el resto de proyectos, en caso de no estar en el repositorio local el resto de proyectos que lo usen no se actualizarán a este nuevo artefacto generado.
 
 **mvn eclipse:clean eclipse:eclipse** : genera automáticamente el archivo .project y .classpath necesario para la importación del proyecto en eclipse.
 
