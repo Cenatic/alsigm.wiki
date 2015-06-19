@@ -46,6 +46,7 @@ IDE Eclipse 3.6 Helios o superior
 Máquina virtual Java JDK 1.5 para compilar, 1.6 para Apache Tomcat
 
 #### Requisitos de instalación
+
 * Base de datos: Se deben crear los esquemas de base de datos correspondientes siguiendo las indicaciones del documento SGM_2012_*_Manual Instalación AL SIGM.doc.
 
 * Servidor de aplicaciones: el servidor de aplicaciones Apache Tomcat se debe configurar siguiendo las indicaciones del documento SGM_2012_*_Manual Instalación AL SIGM.doc.
