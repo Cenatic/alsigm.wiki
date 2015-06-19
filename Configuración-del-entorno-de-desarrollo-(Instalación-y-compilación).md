@@ -129,26 +129,24 @@ http://maven.apache.org/download.html#Installation
 
 En caso de que se quiera generar, regenerar los proyectos proporcionados con los fuentes con maven, se ha obligado a que cuando se realice la tarea de compilación se use de manera obligatoria con una Jdk 1.5. Para ello se deberán definir unas variables en el settings.xml de maven que se encuentra bajo el “home del usuario actual”/.m2/settings.xml
 
-| <settings>    | 
-| ------------- |
-| <profiles>    | 
-|               | 
-|<profile>      | 
-|<id>development</id>|  
-|<profile>
-|               |
-|<id>development</id>|
-|<JAVA_1_5_HOME>c:/desarrollo/java/jdk1.5/</JAVA_1_5_HOME>|
-|</properties>|
-||
-|</profile>|
-|</profiles>|
-||
-|<activeProfiles>|
-|<activeProfile>development</activeProfile>|
-|</activeProfiles>|
-||
-|</settings>|
+*<settings>
+
+*<profiles>
+*<profile>
+*<id>development</id>
+
+*<properties>
+*<JAVA_1_5_HOME>c:/desarrollo/java/jdk1.5/</JAVA_1_5_HOME>
+*</properties>
+
+*</profile>
+*</profiles>
+
+*<activeProfiles>
+*<activeProfile>development</activeProfile>
+*</activeProfiles>
+
+*</settings>
 
 **Nota:** esto solo es necesario si se quiere regenerar con maven, en caso de quererlo hacer con otro Ide no será necesario.
 
