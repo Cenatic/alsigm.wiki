@@ -194,4 +194,5 @@ Si queremos que desde el raíz se ejecuten los comandos en los war se deberá ej
 Ejemplos desde el raíz:
 
 **mvn clean install -Dmaven.test.skip=true** (instalará todos los jars)
+
 **mvn clean package -Dmaven.test.skip=true** -Dwars (genera los wars)
