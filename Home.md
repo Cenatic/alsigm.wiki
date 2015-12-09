@@ -2,6 +2,10 @@
 
 ###En esta sección tendréis disponible la documentación actualizada sobre la plataforma AL SIGM, así como los enlaces a la documentación histórica del proyecto en su anterior etapa. 
 
+####Descripción general
+
+[Descripción general de AL SIGM](http://blogs.forja.cenatic.es/al-sigm/2013/01/24/descripcion-general/)
+
 ####Comunidad
 
 [Composición](https://github.com/Cenatic/alsigm/wiki/Composici%C3%B3n)
