@@ -6,6 +6,8 @@
 
 [Descripción general de AL SIGM](http://blogs.forja.cenatic.es/al-sigm/2013/01/24/descripcion-general/)
 
+[Nuestros acuerdos legales](http://blogs.forja.cenatic.es/al-sigm/2013/01/24/nuestros-acuerdos-legales/)
+
 ####Comunidad
 
 [Composición](https://github.com/Cenatic/alsigm/wiki/Composici%C3%B3n)
