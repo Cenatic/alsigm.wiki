@@ -24,7 +24,7 @@
 
 [Formación](https://github.com/Cenatic/alsigm/wiki/Formaci%C3%B3n)
 
-####Histórico de documentación
+####Documentación
 
 [Histórico de documentación proyecto AL SIGM](https://github.com/Cenatic/alsigm/wiki/Hist%C3%B3rico-de-documentaci%C3%B3n,-bugs-e-incidencias-de-AL-SIGM)
 
