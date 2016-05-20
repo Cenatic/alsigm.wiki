@@ -32,16 +32,6 @@ https://forja.cenatic.es/plugins/mediawiki/wiki/alsigm/index.php/P%C3%A1gina_pri
 * [Documentación técnica](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=613)
 * [Manuales](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=622)
 
-#####Gestión de la comunidad
-
-* [Actas](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=670)
-* [Acuerdos legales](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=671)
-* [Formularios de candidaturas](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=673)
-* [Modelo de soporte profesional](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=682)
-* [Obligaciones](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=674)
-* [Primer concurso Micropymes y emprendedores](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=727)
-* [Ranking de empresas](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=724)
-
 #####[Guías de referencia y buenas prácticas](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=577)
 
 #####[Presentaciones](https://forja.cenatic.es/docman/?group_id=223&view=listfile&dirid=576)
@@ -69,16 +59,3 @@ https://forja.cenatic.es/plugins/mediawiki/wiki/alsigm/index.php/P%C3%A1gina_pri
 
 [Forja AL SIGM](https://forja.cenatic.es/tracker/?atid=1060&group_id=223&func=browse)
 
-###Listas de correo
-
-Aquí se pueden encontrar los enlaces a los archivos del histórico de las listas de correo de AL SIGM
-
-[Lista comité de dirección](https://lists.forja.cenatic.es/pipermail/alsigm-comdireccion/)
-
-[Lista comité técnico](https://lists.forja.cenatic.es/pipermail/alsigm-comtecnico/)
-
-[Lista empresas](https://lists.forja.cenatic.es/pipermail/alsigm-empresas/)
-
-[Lista miembros](https://lists.forja.cenatic.es/pipermail/alsigm-miembros/)
-
-[Lista novedades](https://lists.forja.cenatic.es/pipermail/alsigm-novedades/)
