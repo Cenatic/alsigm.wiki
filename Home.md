@@ -26,7 +26,7 @@
 
 ####Documentación
 
-[Documentación del proyecto AL SIGM](https://github.com/Cenatic/alsigm/wiki/Hist%C3%B3rico-de-documentaci%C3%B3n,-bugs-e-incidencias-de-AL-SIGM)
+[Documentación del proyecto AL SIGM](https://github.com/e-admin/alsigm/wiki/Documentaci%C3%B3n-AL-SIGM)
 
 
 
